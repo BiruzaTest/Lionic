@@ -763,14 +763,14 @@ body {
   margin-right: 56px;
 }
 
-.nav__item_footer {
+.nav__item--footer {
   font-size: 15px;
   font-weight: 600;
   line-height: 1;
   color: #787878;
 }
 
-.nav__item_footer:not(:last-child) {
+.nav__item--footer:not(:last-child) {
   margin-right: 28px;
 }
 
@@ -803,14 +803,14 @@ body {
   outline: none;
 }
 
-.social__link_mail svg path{
+.social__link--mail svg path{
   fill: transparent;
   stroke: #000;
   stroke-width: 2px; 
   transition: stroke .3s ease-in-out;
 }
 
-.social__link_mail:hover svg path {
+.social__link--mail:hover svg path {
   fill: transparent;
   stroke: #71a7e2;
   stroke-width: 2px; 
@@ -820,7 +820,7 @@ body {
   fill: #3172b9;
 }
 
-.social__link_mail:active svg path {
+.social__link--mail:active svg path {
   fill: transparent;
   stroke: #3172b9;
   stroke-width: 2px; 
